@@ -1,20 +1,20 @@
 {
-  "name": "xacro",
-  "package": "xacro",
-  "version": "1.0.0",
-  "title": "مكتبة xacro — مكتبة xacro للغة APL للغة APL",
-  "description": "مكتبة xacro للغة APL. كلمات عربية للغة APL تلف حزمة xacro.",
-  "entry": "xacro_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xacro"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xacro"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xacro"
+ "name": "xacro",
+ "package": "xacro",
+ "version": "1.0.0",
+ "title": "مكتبة xacro للغة APL",
+ "description": "مكتبة xacro للغة APL. كلمات عربية للغة APL تلف حزمة xacro.",
+ "entry": "xacro_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xacro"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xacro"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xacro"
 }
